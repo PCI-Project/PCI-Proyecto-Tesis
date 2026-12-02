@@ -82,7 +82,7 @@ Cubre como mínimo:
 8. Priorización: seguridad primero; presupuesto que no cubre seguridad → alerta global crítica; `costo_beneficio` frente a `peor_primero` con un caso donde el orden cambie; presupuesto nulo → `sin_presupuesto`; comparación de modos presente.
 9. `entrada_ejemplo.json` produce un análisis que valida contra el esquema.
 10. Narrativa automática valida contra el esquema y cubre todos los tramos; `redactar` con un `llamar_modelo` falso que devuelve JSON inválido cae a la automática tras un reintento; con uno válido devuelve `"modelo"`.
-11. El HTML se genera, contiene cada tramo, la tabla de priorización, la sección de firma y no tiene `{{` sin resolver.
+11. El HTML se genera, contiene cada tramo, la tabla de priorización, la sección de firma y no tiene `&#123;&#123;` sin resolver.
 
 ### README.md
 Qué es, arquitectura en 5 líneas (remitir al contrato), instalación, comandos, cómo conectar un modelo de lenguaje con `llamar_modelo` (ejemplo genérico de 10 líneas sin proveedor concreto), cómo calibrar, cómo correr las pruebas (`python -m unittest discover -s tests -v` desde `agente-recomendaciones`), y "Decisiones de implementación".
